@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Thomas"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "Shows what you are currently playing on ListenBrainz, from any device",
+        "Icon": "audio-x-generic",
+        "Id": "org.thomas.listenbrainz",
+        "License": "GPL-2.0-or-later",
+        "Name": "ListenBrainz Now Playing",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
